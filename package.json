@@ -1,0 +1,19 @@
+{
+  "name": "usdc-transfer",
+  "version": "1.0.0",
+  "description": "Script to transfer USDC on NEAR blockchain",
+  "type": "module",
+  "main": "transfer.js",
+  "scripts": {
+    "start": "node transfer.js"
+  },
+  "dependencies": {
+    "@near-js/accounts": "^2.2.6",
+    "@near-js/keystores": "^2.2.6",
+    "@near-js/providers": "^2.2.6",
+    "@near-js/crypto": "^2.2.6",
+    "@near-js/utils": "^2.2.6",
+    "axios": "^1.6.0",
+    "dotenv": "^17.2.1"
+  }
+}
